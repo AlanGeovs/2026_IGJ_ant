@@ -1,0 +1,91 @@
+.copyright_des, .edu2_copyright_wrap, .widget, .widget-contact ul li, .widget-links ul, .widget-links ul li {
+    float: left;
+    width: 100%
+}
+.cards_wrap, footer .ugj_title_bb_doble_white {
+    font-size: 18px
+}
+footer {
+    background-color: var(--blue);
+    padding: 2.5%
+}
+.widget-links ul li {
+    text-align: left;
+    font-size: 18px;
+    color: var(--white)
+}
+.widget-links ul li a {
+    display: inline-block;
+    color: var(--white);
+    position: relative;
+    padding: 5px 0 5px 15px;
+    font-size: 15px
+}
+.widget-links ul li a:hover {
+    padding-left: 20px;
+    color: var(--white)!important
+}
+footer .widget h5 {
+    margin: 0 0 30px
+}
+.widget-contact ul {
+    list-style: none
+}
+.widget-contact ul li {
+    margin-bottom: 5%;
+    color: var(--white);
+    font-size: 15px
+}
+.widget-contact ul li i {
+    margin-right: 2%
+}
+.cards_wrap li:hover, .widget-contact ul li a {
+    color: var(--white)
+}
+footer iframe.ugj_map {
+    width: 600px;
+    height: 250px;
+    border: 0
+}
+.edu2_copyright_wrap {
+    padding: 1% 0;
+    background-color: var(--blueRey)
+}
+.copyright_des span, .widget-links ul li, .widget-links ul li a {
+    font-weight: 400;
+    text-transform: capitalize
+}
+.copyright_des {
+    text-align: center
+}
+.copyright_des span {
+    display: block;
+    text-align: center;
+    color: var(--white)
+}
+.copyright_des span a {
+    text-transform: uppercase;
+    display: inline-block;
+    text-align: center;
+    font-size: 12px;
+    color: var(--white);
+    font-weight: 700
+}
+.cards_wrap {
+    float: none;
+    text-align: center
+}
+.cards_wrap li {
+    display: inline-block;
+    margin-right: 5%
+}
+.cards_wrap li:last-child {
+    margin-right: 0
+}
+.cards_wrap li a {
+    position: relative
+}
+.cards_wrap li a i {
+    color: var(--white);
+    font-size: 20px
+}

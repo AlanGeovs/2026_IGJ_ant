@@ -1,0 +1,89 @@
+/* Paleta de colores */
+:root {
+    --primary-color: #822433; /* Guinda */
+    --secondary-color: #2C3E50; /* Gris oscuro */
+    --background-color: #F5F5F5; /* Gris claro */
+    --white-color: #FFFFFF;
+}
+
+/* Estilos de fondo y generales */
+.bg-light-custom {
+    background-color: var(--background-color) !important;
+}
+
+/* Estilos de botones y textos principales */
+.btn-primary-custom,
+.btn-primary-custom:hover {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: var(--white-color) !important;
+}
+
+.text-primary-custom {
+    color: var(--primary-color) !important;
+}
+
+/* Estilos para el contenedor principal */
+.card {
+    border: none;
+    border-radius: 1rem;
+}
+
+/* Estilo para la nueva barra de navegación con el color deseado */
+.bg-academia {
+    /* El !important es clave para anular estilos de Bootstrap */
+    background-color: rgb(157, 36, 73) !important; 
+}
+/* Opcional: Define el color de los textos en la barra si el texto se ve mal */
+.bg-academia .navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+
+/* Opcional pero recomendado para asegurar que los enlaces sigan siendo blancos */
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+
+.badge {
+  display: inline-block;
+  padding: .25em .4em;
+  font-size: 75%;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: .25rem; /* Bordes redondeados */
+}
+
+
+
+.badge-success {
+    background-color: #28a745; /* El color verde para éxito */
+    color: #fff; /* Color blanco para el texto, para que sea legible */
+    padding: 0.2em 0.5em; /* Espacio interior para que no quede pegado al texto */
+    border-radius: 0.25em; /* Bordes redondeados */
+    font-size: 0.85em; /* Tamaño de letra pequeño */
+    font-weight: 700; /* Texto en negrita */
+    display: inline-block; /* Permite aplicar padding y otros estilos */
+    }
+
+
+.bg-warning {
+  background-color: #ffc107; /* Un color amarillo, el color de advertencia [2] */
+  color: #212529; /* Color del texto, usualmente un gris oscuro */
+}
+
+/* Esto afecta a todos los select del formulario con la clase form-control */
+.form-group select.form-control[name="perfil"] {
+    /* Forzamos un ancho mínimo para que la lista desplegable sea más ancha que la caja de texto */
+    min-width: 300px; /* Ajusta este valor según el ancho de la carrera más larga */
+}
+
+/* Forzar que las opciones tomen el espacio necesario */
+.form-group select.form-control[name="perfil"] option {
+    white-space: normal !important;
+    /* Puedes intentar forzar el ancho mínimo aquí también si no funciona en el select */
+    min-width: 300px; /* Ajusta para que quepa la carrera más larga */
+}

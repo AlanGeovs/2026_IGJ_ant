@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 🛑 1. REGLA DE EXCLUSIÓN CRÍTICA: Ignorar completamente la carpeta /acuerdo286/
+    # Si la URL solicitada comienza con '/acuerdo286/', deja de procesar y permite que el .htaccess de la subcarpeta actúe.
+    # [L] = Last, termina el procesamiento aquí.
+    RewriteRule ^acuerdo286/ - [L]
+
+    # 2. FRONT-CONTROLLER: Regla para el resto del sitio (todo lo que NO está en /acuerdo286/)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+    
+    # 3. REGLAS DE HTTPS y WWW (Deja tus reglas originales aquí, están bien)
+    RewriteCond %{HTTP_HOST} ^www\.gaussjordan\.edu\.mx$ [NC]
+    RewriteRule ^(.*)$ https://gaussjordan.edu.mx/$1 [L,R=301]
+
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+</IfModule>
+<IfModule !mod_rewrite.c>
+
+  ErrorDocument 404 /index.php
+</IfModule>
+
+<FilesMatch "\.(css|js|ico|pdf|jpg|jpeg|png|gif|php|woff|webp|WebP)$">
+  SetOutputFilter DEFLATE
+</FilesMatch>
+

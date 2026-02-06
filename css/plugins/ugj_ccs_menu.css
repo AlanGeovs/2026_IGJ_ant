@@ -1,0 +1,128 @@
+/*----- modal -----*/
+.modal-lg > button.close > i{color: var(--dorado) !important}
+.user-box{float:left;width:100%;background-color:var(--white);padding:2.5%;text-align:center}
+/* .user-box h2{font-size:22px;font-weight:bold;text-transform:uppercase;margin:0px 0px 30px 0px;color:var(--red)} */
+/* .user-box form{float:left;width:100%;margin:0px;padding:0px}
+.user-box .form{float:left;width:100%}
+.user-box .input-container .radio-value{height:20px;width:20px;float:left;background-size:10px auto;margin:0px 10px 0px 0px}
+.radio-value{background-color:var(--white);background-repeat:no-repeat;background-position:center;border:2px solid var(--white2);border-radius:3px;display:inline-block;height:28px;margin-right:5px;position:relative;vertical-align:-0.5em;width:28px}
+input:checked+.radio-value{background-image:url(images/tick.png);border-color:var(--blue2)}
+.user-box .input-container .radio{float:left}
+.user-box .input-container label{float:left;width:100%;font-size:12px;color:var(--gray);text-align:left}
+.user-box .input-container label p{float:left;margin:2px 0px;font-weight:normal;line-height:normal}
+.user-box .input-container .radio, .user-box .input-container .checkbox{margin:0px}
+.user-box .option{float:left;width:100%;position:relative;margin:0px 0px 15px 0px}
+.user-box .option:before, .user-box .option:after{position:absolute;content:"";height:1px;width:38%;background-color:var(--white3);left:0px;top:50%}
+.user-box .option:after{left:auto;right:0px}
+.user-box .option h5{font-size:14px;color:var(--gray2)}
+.user-box .social-login{float:left;width:100%}.user-box .social-login a{float:left;width:50%;padding:12px 15px;font-size:14px;color:var(--white);border:none;font-weight:normal;text-align:left;margin:0px;line-height:normal}
+.user-box .social-login a i{font-size:18px;margin:0px 10px 0px 0px;float:left}
+.user-box .social-login a.google{background-color:var(--red2);border-radius:3px 0px 0 3px}
+.user-box .social-login a.facebook{background-color:var(--blue3);border-radius:0px 3px 3px 0px}
+.user-box-footer{float:left;width:100%;background-color:var(--white4);border-top:solid 1px var(--white3);padding:18px 20px;text-align:center}
+.user-box-footer>p{width:100%;float:left;text-align:center}
+.user-box-footer a{color:var(--blue4)}
+.input-container{float:left;width:100%;position:relative;margin:0px 0px 20px 0px }
+.input-container{float:left;margin:0px 0px 15px 0px;position:relative;width:100% }
+.input-container i{position:absolute;width:16px;height:18px;left:18px;top:16px;background-repeat:no-repeat;background-position:bottom;color:var(--gray2);z-index:250}
+.input-container i.name{background-image:url(../images/signin.png)}
+.input-container i.pass{background-image:url(../images/register.png)}
+.input-container i.company{background-image:url(../images/company.png)}
+.input-container i.mail{background-image:url(../images/e-mail.png);height:12px;top:18px}
+.input-container i.location{background-image:url(../images/location.png)}
+.input-container i.destination{background-image:url(../images/destination.png)}
+.input-container input[type="text"], .input-container input[type="password"]{padding:6px 20px 6px 40px;font-size:15px;color:var(--blue5);background-color:--white;box-shadow:0px 3px 3px 0px rgba(0,0,0,0.05) inset;-moz-box-shadow:0px 3px 3px 0px rgba(0,0,0,0.05) inset;-webkit-box-shadow:0px 3px 3px 0px rgba(0,0,0,0.05) inset;height:48px;width:100%;border-radius:3px;border:2px solid var(--white2)}
+.input-container span.add-on{position:absolute;left:15px;top:13px;height:100%;color:var(--gray2)}
+.input-container .dropdown{float:left;width:100%}
+.input-container .dropdown button{float:left;width:100%;border:2px solid var(--white2);border-radius:3px;min-height:48px;padding:6px 20px 6px 32px;width:100%;color:var(--gray2);text-align:left}
+.input-container .dropdown button p{float:left;margin:0px}
+.input-container .dropdown button span{float:right;font-size:22px}
+.input-container .dropdown button p{margin:0px}
+.input-container .btn-default:hover, .input-container .btn-default:focus, .input-container .btn-default.focus, .input-container .btn-default:active, .input-container .btn-default.active, .input-container .open>.dropdown-toggle.btn-default{background:none;border:2px solid var(--white2);color:var(--blue5)}
+.input-container .dropdown .dropdown-menu{min-width:100%} */
+/*----- menú up -----*/
+#header_2{box-shadow:0 1px 3px 0 rgba(0,0,0,.75);position:relative;z-index:10;font-family: 'Open Sans', sans-serif}
+#header_2 .lng_wrap_socials,#header_2 .login_wrap,#header_2 .top_nav{color:var(--white);font-size:20px;padding:5px}
+.top_poli{background:var(--ginda);width:100%;line-height:normal}
+.lng_wrap{float:left}
+/* .lng_wrap{float:right} */
+.lng_wrap .dropdown-menu>li>a{padding:5px 10px}
+.lng_wrap .dropdown-menu li a i{float:left;margin:0px 10px 0px 0px}
+.lng_wrap button{padding:10px 15px;background:rgba(0,0,0,0.2);color:var(--white);border:none;border-radius:0;font-weight:bold;font-size:15px;-webkit-transition:all 1s ease;-moz-transition:all 1s ease;-o-transition:all 1s ease;-ms-transition:all 1s ease;transition:all 1s ease}
+.lng_wrap button i{margin-right:5px}
+.lng_wrap button:active, .lng_wrap .btn-default.active, .lng_wrap .btn-default:active, .lng_wrap .open > .dropdown-toggle.btn-default, .lng_wrap .btn-default.focus, .lng_wrap .btn-default:focus, .lng_wrap button:hover{background:var(--white);color:var(--ginda);-webkit-transition:all 1s ease;-moz-transition:all 1s ease;-o-transition:all 1s ease;-ms-transition:all 1s ease;transition:all 1s ease}
+.lng_wrap .open .dropdown-menu{right:1 !important;left:inherit;padding:0px 25px 0 0}
+.lng_wrap button .caret{margin-left:5px}
+/* .img-right{float:right}
+.img-left{float:left} */
+.ugj_ctn_social{margin-top: -50px}
+/* .fa-facebook:hover{color: var(--blue6) !important;border-bottom:1px solid var(--blue6)} */
+/* .fa-twitter:hover{color: var(--blue7) !important;border-bottom:1px solid var(--blue7)} */
+/* .fa-youtube:hover{color: red !important;border-bottom:1px solid red} */
+/* .fa-google-plus:hover{color: var(--red2) !important;border-bottom:1px solid var(--red2)} */
+/* .lng_wrap_socials>.fa{-webkit-transition:all .3s ease;-moz-transition:all .3s ease;-o-transition:all .3s ease;-ms-transition:all .3s ease;transition:all .3s ease} */
+/* .lng_wrap_socials:hover>.fa{-webkit-transform:rotate(-5deg);-moz-transform:rotate(-5deg);-o-transform:rotate(-5deg);-ms-transform:rotate(-5deg);transform:rotate(-5deg)} */
+/*----- menú -----*/
+.kode_navigation{float:left;width:100%;background:var(--white);position:relative; border-bottom: 5px solid var(--dorado);}
+.ugj_logo{width: 100%}
+#mobile-header{display:none}
+.ugj_menu_mobile{background: var(--white) none repeat scroll 0 0;font-size:26px;height:50px;left:20px;position:absolute;text-align:center;top:14%;width:50px;z-index:10;padding-top:3%}
+.ugj_menu_mobile a{color:var(--dorado)}
+.logo_wrap{width:100%;padding:0px 0px}
+.logo_wrap_poli_0{display: none}
+.logo_wrap_poli_1{display: block}
+.menu-logos{padding: 1% 0;display: flex;flex-direction: row;flex-wrap: nowrap;justify-content: flex-end;align-items: center;text-align: center}
+.gj_img_logo{width: 45%}
+/* .gj_img_io{width: 100%;margin-top: 3%} */
+.nav_2{width:100%;margin-top: 1.5%}
+.nav_2 ul{width:100%;text-align:center}
+.nav_2 ul li{display:inline-block;position:relative;margin-right: 1%;padding:0% 1%;border-radius: 5%}
+.nav_2 ul li a{display:block;color:var(--blue);font-size:16px;font-weight:bold;position:relative}
+/*----- sub-menú -----*/
+.nav_2 ul li:hover > ul{opacity:1;top:100%;visibility:visible;-webkit-transition:all 1s ease;-moz-transition:all .3s ease;-o-transition:all .3s ease;-ms-transition:all .3s ease;transition:all .3s ease}
+.nav_2 ul ul{background-color:var(--white);left:0;opacity:0;position:absolute;margin-top:0px;padding: 5% 0% 5% 15%;visibility:hidden;width:200px;z-index:10;-webkit-transition:all .3s ease;-moz-transition:all .3s ease;-o-transition:all .3s ease;-ms-transition:all .3s ease;transition:all 1s ease}
+.nav_2 ul ul li{display:inline-block;padding:0;position:relative;width:100%;text-align:left;margin-bottom: 1px}
+.nav_2 ul ul li a{font-size:14px;font-weight:normal;padding:7px 10px}
+.nav_2 ul ul li a:hover{color: var(--selection	)}
+/*----- botón de inscripción online -----*/
+.btn-float ul li.ugj_io{transform: translateX(-140px);background-color: var(--dorado);width: 210px}
+/*----- botón de re-inscripción online -----*/
+.btn-float ul li.ugj_ro{transform: translateX(-170px);background-color: var(--blue3);width: 240px}
+/*----- botón de whatsapp -----*/
+.btn-float ul li.ugj_wh{transform: translateX(-90px);background-color: var(--green);width: 160px}
+/*----- menú de botones -----*/
+.btn-float{position: absolute;top:15vh;background-color: inherit;height: 300px;width: 300px;margin: 140px 0}
+.btn-float ul{margin-left: 0;overflow: hidden;display: flex;flex-direction: column;align-items: flex-start;cursor: pointer;position: fixed}
+.btn-float ul li{position: relative;background: white;list-style-type: none;padding: 10px 0;border-radius: 0 200px 200px 0;-webkit-transition:all 1s ease-in;-moz-transition:all 1s ease-in;-o-transition:all 1s ease-in;-ms-transition:all 1s ease-in;transition:all 1s ease-in}
+.btn-float ul li:hover{transform: translateX(0)}
+.btn-float ul li a{font-weight: bold;color: white;text-decoration: none;padding-left: 10px}
+.btn-float ul li a i{margin-left: 15px;padding: 10px;border-radius: 50%;color: var(--white);font-size: 30px}
+/*----- menú mobile -----*/
+.sidr{display: none;position: fixed;top: 0;height: 100%;z-index: 999999;width: 260px;overflow-x: none;overflow-y: auto;font-size: 15px;background: var(--blue);color: var(--white);padding: 30px}
+.sidr.right{left: auto;right: -260px}
+.sidr.left{left: -260px;right: auto}
+.sidr .sidr-inner{padding: 0 0 15px}
+/* .sidr .sidr-inner > p{margin-left: 15px;margin-right: 15px} */
+/* .sidr h1, .sidr h2, .sidr h3, .sidr h4, .sidr h5, .sidr h6{font-size: 18px;font-weight: 400;margin: 0 0 10px;color: var(--white);line-height: 24px;text-transform: uppercase} */
+/* .sidr .sidr-widgets{float: left;width: 100%;padding: 0 15px} */
+/* .sidr p{font-size: 13px;margin: 0 0 12px} */
+/* .sidr p a{color: rgba(255, 255, 255, 0.9)} */
+/* .sidr > p{margin-left: 15px;margin-right: 15px} */
+.sidr ul{display: block;margin: 0 0 15px;padding: 0}
+/* .sidr .kf-sidebar form, .sidr form, .sidr ul li{margin: 0} */
+.sidr ul li{display: block}
+.sidr ul li.active > a, .sidr ul li.active > span, .sidr ul li.sidr-class-active > a, .sidr ul li.sidr-class-active > span, .sidr ul li:hover > a, .sidr ul li:hover > span{color: var(--white)}
+.sidr ul li a, .sidr ul li span{display: block;text-decoration: none;font-weight: 400;line-height: normal;color: var(--white)}
+.sidr ul li ul{border-bottom: none;margin: 0;}
+.sidr ul li ul li{line-height: 40px;font-size: 13px}
+.sidr ul li ul li.active, .sidr ul li ul li.sidr-class-active, .sidr ul li ul li:hover{line-height: 41px}
+.sidr ul li ul li a, .sidr ul li ul li span{color: var(--white);padding-left: 30px}
+/* .sidr .kf-sidebar h2{padding: 0;background: 0 0;font-size: 18px;box-shadow: none} */
+/* .sidr label{font-size: 13px} */
+/* .sidr input[type="text"], .sidr input[type="password"], .sidr input[type="date"], .sidr input[type="datetime"], .sidr input[type="email"], .sidr input[type="number"], .sidr input[type="search"], .sidr input[type="tel"], .sidr input[type="time"], .sidr input[type="url"], .sidr select, .sidr textarea{width: 100%;font-size: 13px;padding: 5px 10px;margin: 0 0 10px;border: none;background: rgba(0, 0, 0, 0.1);color: rgba(255, 255, 255, 0.6);display: block;clear: both;height: 40px} */
+/* .sidr input[type="checkbox"]{width: auto;display: inline;clear: none} */
+/* .sidr input[type="button"], .sidr input[type="submit"]{color: var(--blak);background: var(--white)} */
+/* .sidr input[type="button"]:hover, .sidr input[type="submit"]:hover{background: rgba(255, 255, 255, 0.9)} */
+/* .sidr .widget-tag-cloud ul li{margin: 0 0 5px 5px} */
+/* .sidr .logo_wrap{text-align: center;margin-bottom: 30px} */
+.col-pd-0{padding-left: 0;padding-right: 0;padding: .5%}

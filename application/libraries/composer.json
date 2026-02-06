@@ -1,0 +1,12 @@
+{
+    "name": "mkt/application",
+    "authors": [
+        {
+            "name": "web-master-merik",
+            "email": "webmaster@grupomerik.com.mx"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.1"
+    }
+}

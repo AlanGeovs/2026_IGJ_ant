@@ -1,0 +1,57 @@
+##################################
+# Sistema / OS / Editor
+##################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+##################################
+# Logs
+##################################
+error_log
+*.log
+
+##################################
+# Backups y archivos comprimidos
+##################################
+*.zip
+*.rar
+*.tar
+*.gz
+Respaldo Web/
+backup/
+backups/
+
+##################################
+# Uploads y archivos de usuarios
+##################################
+uploads/
+files/
+docs/
+documentos_sustentantes/
+images/
+
+##################################
+# CodeIgniter
+##################################
+application/cache/
+application/logs/
+application/sessions/
+
+##################################
+# Configuración sensible
+##################################
+application/config/database.php
+application/config/config.php
+
+##################################
+# Composer / dependencias
+##################################
+vendor/
+
+##################################
+# Temporales
+##################################
+tmp/
+temp/ 

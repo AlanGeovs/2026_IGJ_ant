@@ -1,0 +1,20 @@
+<IfModule mod_rewrite.c>
+    # CRÍTICO: Desactivar MultiViews
+    Options -MultiViews
+    
+    RewriteEngine On
+    
+    # 1. Si la solicitud NO es un archivo real y NO es un directorio real
+    # Esto incluye rutas como /procesos/mi_archivo
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # 2. Intentar buscar un archivo .php que coincida con la solicitud completa
+    # El archivo debe existir en la ruta real (ej. /acuerdo286/procesos/mi_archivo.php)
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+
+    # 3. Reescribe la URL interna. El patrón (.*) captura la ruta completa.
+    # Ejemplo: 'procesos/mi_archivo' -> 'procesos/mi_archivo.php'
+    RewriteRule ^(.*)$ $1.php [L]
+
+</IfModule>

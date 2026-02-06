@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /privacidad/
+Disallow: /cookies/
+Disallow: /docs/
+Disallow: /ver_tabla/
+Disallow: /diplomados/
+Disallow: /bachilleratos/
+Disallow: /licenciatura/
+Disallow: /carreras-cortas/
+Disallow: /calcula-tu-beca/
+Disallow: /descargas/
+Disallow: /*index.php
+Disallow: /?from=
+
+site:https://gaussjordan.edu.mx/sitemap.xml
